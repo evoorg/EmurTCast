@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EmurTCast: probabilistic forecasts of emergency-department arrivals by triage code"
+type: software
+authors:
+  - family-names: Paesano
+    given-names: Simone
+    affiliation: "University of Naples Federico II"
+repository-code: "https://github.com/evoorg/EmurTCast"
+license: AGPL-3.0-or-later
+date-released: "2026-12-17"
+keywords:
+  - emergency department
+  - probabilistic forecasting
+  - negative binomial
+  - triage
+  - healthcare analytics
